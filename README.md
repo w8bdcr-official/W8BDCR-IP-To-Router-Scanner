@@ -564,3 +564,15 @@ If you find this tool useful, please:
 </div>
 
 
+
+## 📊 Stars
+
+[![Star History](https://api.star-history.com/svg?repos=w8bdcr-official/W8BDCR-IP-To-Router-Scanner&type=Date)](https://www.star-history.com/?repos=w8bdcr-official%2FW8BDCR-IP-To-Router-Scanner&type=date)
+
+Star history chart for this repo — it fills in as people star it.
+
+## 🌍 StarMapper
+
+[![StarMapper](https://starmapper.bruniaux.com/api/map-image/w8bdcr-official/W8BDCR-IP-To-Router-Scanner)](https://starmapper.bruniaux.com/w8bdcr-official/W8BDCR-IP-To-Router-Scanner)
+
+*W8BDCR's own StarMapper map — dots appear on the world map as people from around the world star this repo. The map is empty until the repo has stars.*
